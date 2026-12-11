@@ -1,4 +1,4 @@
-﻿# PantryBridge
+﻿# Food-Commerce-Platform
 
 A Next.js marketplace application with product, customer, shopping cart and order workflows.
 
